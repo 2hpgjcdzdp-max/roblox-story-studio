@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "runtime": "ipad-studio",
+  "character_actions": [
+    "idle", "walk", "run", "jump", "fall", "dance", "laugh", "cry", "panic", "point",
+    "wave", "cheer", "shrug", "think", "recoil", "sit", "fly", "spin", "talk", "surprised"
+  ],
+  "camera_moves": ["push", "orbit", "crash", "track", "static"],
+  "environments": ["town", "school"],
+  "character_slots_per_scene_recommended": 4,
+  "notes": "These are procedural animation presets implemented in index.html. The original Blender engine contains additional desktop-only acting, props, world sets and effects."
+}
